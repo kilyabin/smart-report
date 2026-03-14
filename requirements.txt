@@ -1,0 +1,8 @@
+# Core dependencies
+rich>=13.0.0
+
+# GUI dependencies (optional)
+PyQt6>=6.4.0
+
+# Build dependencies
+PyInstaller>=6.0.0
